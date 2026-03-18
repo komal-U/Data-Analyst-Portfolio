@@ -1,0 +1,6 @@
+Customer Segmentation Insights
+
+1. High value customers have high spending scores.
+2. Premium customers contribute significant revenue.
+3. Budget customers spend less despite moderate income.
+4. Businesses should focus marketing on high value and premium segments.

@@ -1,0 +1,59 @@
+SQL DATA ANALYSIS PROJECT – NETFLIX DATASET
+
+Dataset Information
+-------------------
+Sample dataset containing Netflix movies and TV shows.
+
+Columns in dataset:
+show_id
+type
+title
+director
+cast
+country
+date_added
+release_year
+rating
+duration
+listed_in
+description
+
+Tools Used
+----------
+MySQL
+MySQL Workbench
+
+Analysis Performed
+------------------
+
+1. Movies vs TV Shows Distribution
+Query used to count number of movies and TV shows.
+
+2. Content Released Per Year
+Analyzed how many titles were released each year.
+
+3. Top Countries Producing Content
+Identified countries with highest number of titles.
+
+4. Most Common Ratings
+Analyzed ratings such as TV-MA, PG-13 etc.
+
+5. Genre Analysis
+Checked most common genres in Netflix content.
+
+6. Director Analysis
+Identified directors with most titles.
+
+7. Long Duration Movies
+Found movies with longer durations.
+
+Key Insights
+------------
+• Movies appear more frequently than TV Shows.
+• Some countries produce more Netflix content.
+• Certain ratings dominate Netflix catalog.
+• Content production increased in recent years.
+
+Conclusion
+----------
+SQL queries were used to explore and analyze Netflix dataset to identify trends in content type, ratings, genres, and production countries.

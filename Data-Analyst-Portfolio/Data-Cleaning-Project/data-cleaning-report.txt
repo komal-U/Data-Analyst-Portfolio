@@ -1,0 +1,35 @@
+DATA CLEANING PROJECT – NETFLIX DATASET
+
+Dataset Information
+Rows: 8808
+Columns: show_id, type, title, director, cast, country, date_added, release_year, rating, duration, listed_in, description
+
+Cleaning Steps Performed
+
+1. Handled Missing Values
+Blank values in columns such as country and director were replaced with "Unknown".
+
+2. Removed Extra Spaces
+Used TRIM() function to remove leading and trailing spaces in:
+- title
+- director
+- listed_in
+
+Formula used:
+=TRIM(CLEAN(cell))
+
+3. Created Year Column
+Extracted year from date_added column using:
+=YEAR(date_cell)
+
+4. Standardized Data
+Ensured consistent formatting for text fields.
+
+5. Removed Unnecessary Spaces and Hidden Characters
+Used TRIM and CLEAN functions.
+
+Final Result
+Dataset cleaned and ready for analysis and visualization.
+
+Tools Used
+Microsoft Excel
